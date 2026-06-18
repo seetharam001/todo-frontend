@@ -1,1 +1,0 @@
-jdbc:mysql://todo-mysql-seetharam-4bd3.d.aivencloud.com:10241/todo_db?useSSL=true&requireSSL=true&serverTimezone=UTC
