@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:8080/api/todos";
-
+const API_URL = "https://todo-backend-0dk0.onrender.com/api/todos";
 async function loadTasks() {
 
     const response = await fetch(API_URL);
